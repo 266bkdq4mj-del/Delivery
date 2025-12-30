@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>The Next Delivery</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+
+<h1>The Next Delivery</h1>
+<p>Мини-доставка снеков в школе</p>
+
+<button onclick="order()">Заказать</button>
+
+<script>
+function order() {
+  const tg = window.Telegram.WebApp;
+  tg.sendData("Новый заказ из Mini App");
+}
+</script>
+
+</body>
+</html>
